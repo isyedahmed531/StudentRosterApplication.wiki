@@ -1,0 +1,1 @@
+This is the screen to help you navigate through the application via screenshots.
